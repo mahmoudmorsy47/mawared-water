@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/ll_payment"
+    android:layout_width="@dimen/_35sdp"
+    android:layout_height="@dimen/_25sdp"
+    android:layout_marginEnd="@dimen/_4sdp"
+    android:background="@drawable/bg_primary"
+    android:padding="2dp">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/iv_payment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:srcCompat="@drawable/ic_delete_address" />
+
+</androidx.appcompat.widget.LinearLayoutCompat>

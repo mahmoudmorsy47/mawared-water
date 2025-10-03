@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_product"
+        android:title="@string/products" />
+
+    <item
+        android:id="@+id/chatsFragment"
+        android:icon="@drawable/chat_icon"
+        android:title="@string/live_chat" />
+
+    <item
+        android:id="@+id/walletFragment"
+        android:icon="@drawable/wallet_money"
+        android:title="@string/my_points" />
+
+    <item
+        android:id="@+id/moreFragment"
+        android:icon="@drawable/ic_more"
+        android:title="@string/more" />
+
+</menu>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="line">
+
+    <size
+        android:width="4dp"
+        android:height="400dp" />
+
+    <stroke
+        android:color="#000000"
+        android:dashWidth="100dp"
+        android:dashGap="10dp" />
+
+</shape>

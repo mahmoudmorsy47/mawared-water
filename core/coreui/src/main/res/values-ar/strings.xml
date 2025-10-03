@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_name" translatable="false">Aman Eltaryk</string>
+
+    <string name="english">English</string>
+    <string name="arabic">العربية</string>
+
+    <string name="location">الموقع</string>
+    <string name="please_choose_location">يرجى اختيار موقع</string>
+    <string name="error_invalid_image">اختر صورة</string>
+
+    <string name="sar">ريال </string>
+    <string name="pm">مساءً</string>
+    <string name="am">صباحا</string>
+    <string name="save">حفظ</string>
+    <string name="confirm">يتأكد</string>
+    <string name="soon">هكذا</string>
+    <string name="text_ok">حسنا</string>
+    <string name="text_cancel">الغاء</string>
+    <string name="home">الرئسية</string>
+    <string name="more">المزيد</string>
+    <string name="my_reservations">حجوزاتي</string>
+    <string name="my_notifications">إشعاراتي</string>
+    <string name="my_profile">حسابي</string>
+    <string name="edit">تعديل</string>
+    <string name="delete">حذف</string>
+    <string name="from">من</string>
+    <string name="to_txt">إلى</string>
+    <string name="accept">قبول</string>
+    <string name="refuse">رفض</string>
+    <string name="required">الحقل مطلوب</string>
+    <string name="about">عن التطبيق</string>
+    <string name="choose_app_language">اختر لغة التطبيق</string>
+    <string name="my_orders">طلباتي</string>
+    <string name="male">ذكر</string>
+    <string name="female">أنثى</string>
+    <string name="delete_all">حذف الكل</string>
+    <string name="visa">تأشيرة</string>
+    <string name="stc_pay">STC pay</string>
+    <string name="mada">مدى</string>
+    <string name="skip">يتخطى</string>
+    <string name="help">مساعدة</string>
+    <string name="search">بحث</string>
+    <string name="egypt">مصر</string>
+    <string name="saudi_arabia">الملكة العربية السعودية</string>
+    <string name="your_request_has_been_successfully_sent_n_you_will_be_notified_when_the_order_is_fulfilled">تم إرسال طلبك بنجاح \nسيتم اشعارك عند تنفيذ الطلب</string>
+
+    <string name="notifications">الإشعارات</string>
+    <string name="send">إرسال</string>
+    <string name="next">التالي</string>
+    <string name="settings">الإعدادات</string>
+    <string name="reset">اعادة تعيين</string>
+    <string name="please_enter">الرجاء ادخال</string>
+    <string name="please_select">الرجاء إختيار</string>
+
+    <string name="confirmation_code_error">رمز التأكيد غير صالح</string>
+    <string name="validation_code_error">رمز التحقق غير صالح</string>
+    <string name="detect_location">الرجاء تحديد الموقع على الخريطة</string>
+    <string name="IBAN_error">يجب أن يتكون رقم IBAN من 24 رقمًا وحرفًا</string>
+    <string name="ID_error">رقم الهويه يجب ان يكون من ١٠ ارقام</string>
+    <string name="STC_error">رقم STC   يجب ان يكون من ٩ الي ١٢ ارقام</string>
+    <string name="commercial_error">رقم السجل التجاري  يجب ان يكون من ٦ الي ١٢ ارقام</string>
+
+    <string name="error_invalid_code">الرمز غير صحيح</string>
+    <string name="error_invalid_social_link">رابط اجتماعي غير صالح</string>
+    <string name="error_invalid_password">كلمة المرور يجب ان تتكون من اكثر من ٥ حروف او أرقام</string>
+    <string name="old_password_error">يجب أن تكون كلمة المرور الجديدة مختلفة عن القديمة</string>
+    <string name="error_invalid_confirmation_password">تأكيد كلمة المرور غير صحيحة</string>
+    <string name="error_invalid_email">يجب أن يكون البريد الإلكتروني مثل هذا \"example@example.com \"</string>
+    <string name="enter_gender">برجاء ادخال الجنس</string>
+    <string name="please_enter_country">برجاء ادخال الدولة</string>
+    <string name="please_enter_city">برجاء ادخال المدينة</string>
+    <string name="error_invalid_name">خطأ اسم غير صالح</string>
+    <string name="error_invalid_phone">رقم الجوال غير صالح</string>
+    <string name="error_invalid_notification_token">رمز غير صالح للإعلام</string>
+
+    <string name="no_data">لا توجد بيانات متاحة للعرض</string>
+    <string name="time_out">حدث خطأ ما ، انتهت مهلة الاتصال ، يرجى المحاولة مرة أخرى لاحقًا</string>
+    <string name="no_internet_connection">لا يوجد اتصال بالإنترنت</string>
+    <string name="something_went_wrong">هناك شئ خاطئ، يرجى المحاولة فى وقت لاحق</string>
+
+    <string name="text_alert">تنبيه</string>
+    <string name="un_auth">قد تم تسجيل الخروج من حسابك.</string>
+    <string name="block">لقد تم حظر حسابك من قبل الإدارة. في حالة وجود خطأ ما برجاء التواصل مع الإدارة.</string>
+    <string name="text_are_you_sure_logout">هل أنت متأكد من تسجيل الخروج؟</string>
+    <string name="login">تسجيل دخول</string>
+    <string name="login_">تسجيل الدخول</string>
+    <string name="location_error">الرجاء إختيار موقع قبل التأكيد</string>
+
+    <string name="continue_browsing_as_a_visitor">استمر في التصفح كزائر</string>
+    <string name="not_auth">أنت لم تسجل دخولك بعد. تسجيل الدخول أو الاستمرار في التصفح كزائر</string>
+    <string name="you_are_online_now">أنت متصل الآن</string>
+    <string name="you_are_no_longer_connected_to_the_Internet">لم تعد متصلاً بالإنترنت ، يرجى التحقق من اتصالك</string>
+
+    <string name="are_you_sure">هل انت متاكد انك تريد الاستمرار؟</string>
+    <string name="continue_txt">إستمرار</string>
+    <string name="logout">تسجيل خروج</string>
+    <string name="back_to_home">الذهاب للرئسية</string>
+
+    <string name="reject_call">انهاء</string>
+    <string name="answer_call">رد</string>
+
+    <string name="phone">رقم الجوال</string>
+    <string name="phone_or_email">رقم الجوال أو البريد الالكتروني</string>
+    <string name="password">كلمة المرور</string>
+    <string name="password_hint">xx xxxxx</string>
+    <string name="email_hint" translatable="false">example@example.com</string>
+    <string name="name">اسم المستخدم</string>
+    <string name="email">البريد الالكتروني</string>
+
+    <string name="select">اختار</string>
+
+    <string name="new_password">كلمة مرور جديدة</string>
+    <string name="confirm_new_password">تأكيد كلمة المرور الجديدة</string>
+    <string name="user_name">اسم المستخدم</string>
+    <string name="confirm_password">تأكيد كلمة المرور</string>
+
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="locus_rationale_title">إذن الموقع مطلوب</string>
+    <string name="locus_rationale_message">يحتاج هذا التطبيق إلى إذن الموقع ، يرجى قبول استخدام وظيفة الموقع.</string>
+    <string name="locus_permission_blocked_title">إذن الموقع مطلوب</string>
+    <string name="locus_permission_blocked_message">يحتاج هذا التطبيق إلى إذن الموقع ، يرجى قبول استخدام وظيفة الموقع.</string>
+    <string name="locus_location_resolution_title">إذن الموقع مطلوب</string>
+    <string name="locus_location_resolution_message">يحتاج هذا التطبيق إلى إذن الموقع ، يرجى قبول استخدام وظيفة الموقع.</string>
+    <string name="grant">موافق</string>
+    <string name="deny">رفض</string>
+    <string name="you_should_enable_record_permission">يجب تمكين إذن التسجيل</string>
+    <string name="contact_greeting">أهلا بك عميلنا العزيز</string>
+    <string name="contact_whatsapp_instruction">يسرنا تلقي اقتراحاتكم أو شكاوي على الواتس اب</string>
+    <string name="contact_whatsapp_number">0597864215</string>
+    <string name="contact_email_instruction">أو الإيميل</string>
+    <string name="contact_email">customer.service@mawaredal-hayat.com</string>
+    <string name="contact_response_time">و نعدك بالرد عليك  خلال 24 ساعة</string>
+    <string name="contact_cancel_instruction">في حال رغبتك بإلغاء الإشتراك فضلاً راسلنا على الايميل customer.service@mawaredal-hayat.com</string>
+    <string name="contact_closing">يومك سعيد</string>
+    <string name="delete_title">حذف العنوان</string>
+    <string name="delete_message">هل أنت متأكد أنك تريد حذف هذا العنوان؟</string>
+    <string name="cancel">إلغاء</string>
+    <string name="change_address_warning">يترتب على تغيير العنوان حذف السلة إذا اختلفت المدينة</string>
+    <string name="warning">تنبيه</string>
+    <string name="update">تحديث</string>
+    <string name="please_update_the_app_to_continue">من فضلك قم بتحديث التطبيق للإستمرار</string>
+
+</resources>

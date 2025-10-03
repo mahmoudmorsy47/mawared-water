@@ -1,0 +1,17 @@
+package com.coredata.local
+
+object PreferenceConstants {
+    const val LANGUAGE = "language"
+    const val TOKEN = "token"
+    const val USER_DATA = "userData"
+    const val SOCKET_DATA = "socketData"
+    const val FIREBASE_TOKEN = "firebaseToken"
+    const val AVAILABILITY = "availability"
+    const val IS_LOGIN = "is_login"
+    const val ADDRESS_DATA = "addressData"
+    const val IS_FIRST_TIME = "is_first_time"
+    const val NOTIFICATIONS = "notifications"
+    const val USER_TYPE = "user_type"
+    const val ARABIC = "ar"
+    const val ENGLISH = "en"
+}

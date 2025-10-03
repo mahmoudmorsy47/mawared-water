@@ -1,0 +1,35 @@
+import Dependencies.hilt
+
+plugins {
+    id(Plugins.COMMON)
+    id("com.google.dagger.hilt.android")
+    id("androidx.navigation.safeargs")
+    id("org.jetbrains.kotlin.android")
+}
+
+android {
+    namespace = "com.aait.commonui"
+    buildFeatures {
+        viewBinding = true
+    }
+    compileOptions {
+        sourceCompatibility = Versions.JAVA
+        targetCompatibility = Versions.JAVA
+    }
+    kotlinOptions {
+        jvmTarget = Versions.JAVA.toString()
+    }
+}
+
+dependencies {
+    implementation(project(Modules.NAVIGATION))
+    implementation(project(Modules.Core.CORE_UI))
+    implementation(project(Modules.Core.CORE_DOMAIN))
+    implementation(project(Modules.Common.COMMON_DOMAIN))
+
+    api(Dependencies.PICKERS.IMAGE_COMPRESSOR)
+    api(Dependencies.PICKERS.TED_IMAGE_PICKER)
+    api(Dependencies.PICKERS.COMMONS_IO)
+
+    hilt()
+}

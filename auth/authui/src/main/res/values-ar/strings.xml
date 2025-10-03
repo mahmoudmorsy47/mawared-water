@@ -1,0 +1,153 @@
+<resources>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="choose_your_registration_method">اختر وسيلة تسجيلك</string>
+    <string name="login_as_user">تسجيل دخول شاحن</string>
+    <string name="login_as_delegate">تسجيل دخول ناقل</string>
+    <string name="visitor_login">دخول كزائر</string>
+    <string name="login">تسجيل دخول</string>
+    <string name="welcome_back">مرحبا بك</string>
+    <string name="don_t_have_account">لا يوجد لديك حساب ،</string>
+    <string name="new_account">قم بإنشاء حساب</string>
+    <string name="we_are_glad_your_first_registration">نسعد بتسجيلك لاول مرة</string>
+    <string name="agree_to_all_terms_and_conditions"><u>الموافقة على جميع الشروط و الاحكام     </u></string>
+    <string name="verify_changed_phone">تفعيل رقم الجوال</string>
+    <string name="verification_code">كود التحقق</string>
+    <string name="please_enter_verification_code">برجاء ادخال الكود المرسل إلى رقم جوالك</string>
+    <string name="resend_verification_code">اعادة ارسال رمز التحقق</string>
+    <string name="verify_account">تفعيل الحساب</string>
+    <string name="error_invalid_verification_code">الرجاء ادخال كود التفعيل</string>
+    <string name="get_verify_code">الحصول على رمز تفعيل</string>
+    <string name="forget_password">نسيت كلمة المرور</string>
+    <string name="update_password">تحديث كلمة المرور</string>
+    <string name="did_you_forget_password"><u>هل نسيت كلمة المرور ؟</u></string>
+    <string name="reset_password">استعادة كلمة المرور</string>
+    <string name="verify_">تفعيل</string>
+    <string name="did_you_forget_user_name"><u>هل نسيت إسم المستخدم؟</u></string>
+    <string name="have_account">يوجد لديك حساب ,</string>
+    <string name="do_login">قم بتسجيل الدخول</string>
+    <string name="update_user_name">تحديث اسم المستخدم</string>
+
+    <string name="select_lang_title"><h2> اختر لغتك المفضلة</h2> \nابدأ تسجيل الدخول إلى حسابك معنا</string>
+    <string name="select_lang">اختر اللغة</string>
+    <string name="arbic" translatable="false">اللغة العربية</string>
+    <string name="english" translatable="false">English</string>
+    <string name="confirm">تأكيد</string>
+    <string name="sign_in">تسجيل الدخول</string>
+    <string name="sign_in2">دخول</string>
+    <string name="you_do_not_have_account_press_here">ليس لديك حساب؟<font color="#272265"> سجل جديد</font> </string>
+    <string name="you_do_have_account">لديك حساب؟<font color="#272265"> تسجيل الدخول</font> </string>
+    <string name="login2">برجاء ادخال رقم الجوال لتصلك رسالة التفعيل</string>
+    <string name="did_you_forget_your_password">نسيت كلمة المرور؟</string>
+    <string name="create">إنشاء</string>
+    <string name="create_account">إنشاء حساب</string>
+    <string name="create_your_account">انشئ حسابك الأن</string>
+    <string name="complete_register">استكمال التسجيل</string>
+
+    <string name="forget_title">استرجاع كلمة المرور</string>
+    <string name="reset_title">استعادة كلمة المرور</string>
+    <string name="forget_title2">برجاء ادخال بريدك المسجل لدينا</string>
+    <string name="reset_title2">برجاء ادخال الكود المرسل الي بريدك</string>
+    <string name="register_title"><h2> مرحبا بعودتك</h2> \n<font color="#272265"> سجل حسابك الجديد وانضم إلينا</font>  </string>
+    <string name="register">تسجيل</string>
+    <string name="sign_up">اشتراك</string>
+    <string name="resend_the_code_again">اعادة ارسال الكود</string>
+
+    <string name="validation_code">رمز التأكيد</string>
+    <string name="activation_code">رمز التفعيل</string>
+    <string name="code_hint">كود التحقق</string>
+
+    <string name="confirmation_code_error">رمز التأكيد غير صالح</string>
+    <string name="validation_code_error">رمز التحقق غير صالح</string>
+    <string name="no_data">لا توجد بيانات متاحة للعرض</string>
+
+    <string name="terms_of_use">سياسة الاستخدام</string>
+    <string name="who_are_we">من نحن</string>
+    <string name="policy">سياسة الخصوصيه</string>
+
+    <string name="save">حفظ</string>
+    <string name="change_"><u>تغيير</u></string>
+    <string name="change_password">تغيير كلمة المرور</string>
+    <string name="old_password">كلمة المرور القديمة</string>
+    <string name="my_profile">بيانات حسابي</string>
+    <string name="profile_information">معلومات الملف الشخصي</string>
+    <string name="edit_profile_information">تحرير معلومات ملف الشخصي</string>
+    <string name="search_what_you_want">ابحث عما تريد</string>
+    <string name="accept">قبول</string>
+
+    <string name="notification">الاشعارات</string>
+    <string name="sar">ريال</string>
+    <string name="field_is_required">الحقل مطلوب</string>
+    <string name="confirm_location">تأكيد الموقع</string>
+
+    <string name="detect_location">الرجاء تحديد الموقع على الخريطة</string>
+    <string name="detect_location2">تحديد الموقع</string>
+    <string name="detect_location_error">برجاء اختيار موقعك</string>
+    <string name="select_location">اختر موقعك</string>
+    <string name="error_location">الرجاء تحديد موقعك</string>
+    <string name="login_as_provider">الدخول كمقدم خدمة</string>
+    <string name="active">ادخل الكود المرسل لجوالك</string>
+    <string name="active2">لقد تم ارسال رمزا مكونا من 4 ارقام الى هاتفك
+برجاء ادخال رمز التحقق</string>
+    <string name="did_you_not_receive_the_activation_code">لم يصلك كود التفعيل؟</string>
+    <string name="send_the_code_again">ارسال الكود مرة اخرى</string>
+    <string name="or">أو</string>
+    <string name="browse_as_a_visitor">الدخول كزائر</string>
+    <string name="approval_of_the_policy_of_use_and_conditions">الموافقة على سياسة الإستخدام والشروط</string>
+    <string name="sectors">حدد القسم <h2><font color='#F00B0B'>*</font></h2></string>
+    <string name="dont_have_account">ليس لديك حساب ؟ <font color='#272265'>انضم الينا</font></string>
+    <string name="_000">٠٠٠</string>
+    <string name="id_num">رقم الهوية</string>
+    <string name="commercial_record">رقم السجل التجاري أو رخصة العمل الحر</string>
+    <string name="not_agree">الرجاء الموافقة على سياسة الاستخدام</string>
+    <string name="iban_no">رقم الأيبان</string>
+    <string name="stc_no">رقم Stc Pay</string>
+    <string name="location_on_map">الموقع على الخريطة</string>
+    <string name="country">الدولة</string>
+    <string name="city">المدينة</string>
+    <string name="reefer_code_optional">كود الإحالة(اختياري)</string>
+    <string name="district">الحي</string>
+    <string name="bank_name">اسم البنك</string>
+    <string name="bank_account_num">رقم الحساب البنكي</string>
+    <string name="mobile_maintenance">صيانة الجوالات</string>
+    <string name="mobile_maintenance2">صيانة متنقلة</string>
+    <string name="delivery_and_collection">تسليم وإستلام من الفرع</string>
+    <string name="store_services">خدمات المتاجر</string>
+    <string name="IBAN_error">يجب أن يتكون رقم IBAN من 24 رقمًا وحرفًا</string>
+    <string name="ID_error">رقم الهويه يجب ان يكون من ١٠ ارقام</string>
+    <string name="STC_error">رقم STC   يجب ان يكون من ٩ الي ١٢ ارقام</string>
+    <string name="commercial_error">رقم السجل التجاري  يجب ان يكون من ٦ الي ١٢ ارقام</string>
+    <string name="remaining_time"><u>الوقت المتبقي:</u></string>
+
+    <string name="send_code"><u>اعادة ارسال الكود</u></string>
+
+    <string name="activate_account">تفعيل الحساب</string>
+    <string name="Enter_code_sent_to_mobile">برجاء ادخال كود التحقق المرسل لجوالك</string>
+
+    <string name="basic_information">البيانات الاساسية</string>
+    <string name="service_data">بيانات الخدمة</string>
+    <string name="specialization">التخصص</string>
+    <string name="gender">الجنس</string>
+    <string name="biography">نبذه تعريفية</string>
+    <string name="times_of_work">مواعيد العمل</string>
+    <string name="add_working_hours">يرجي اضافة مواعيد العمل الخاصة بك</string>
+    <string name="consultation_price">سعر الاستشارة</string>
+    <string name="urgent_consultation_price">سعر الاستشارة العاجلة</string>
+    <string name="SR">ريال سعودي</string>
+    <string name="add">إضافة</string>
+    <string name="back_to_login">العوده للتسجيل</string>
+    <string name="your_request_has_management_successfully">تم ارسال طلبك للادارة بنجاح</string>
+    <string name="to_login_please_enter_your_phone_number">لتسجيل الدخول يرجي اضافة رقم جوالك</string>
+    <string name="policy_privacy">سياسة الخصوصية</string>
+    <string name="enter">دخول</string>
+    <string name="please_enter_the_verification_code_sent_to_your_mobile_phone">الرجاء إدخال رمز التحقق المرسل الى جوالك</string>
+    <string name="the_validation_code_must_be_4_numbers">كود التحقق يجب ان يكون ٤ ارقام</string>
+    <string name="the_verification_code_is_incorrect">كود التحقق غير صحيح</string>
+    <string name="to_log_in_add_your_mobile_number_below_and_a_text_message_will_be_sent_to_verify_the_added_number">لتسجيل الدخول أضف رقم جوالك أدناه ، وسيتم ارسال رسالة نصية للتحقق من الرقم المضاف</string>
+    <string name="by_clicking_on_enter_order_you_agree_to_the_privacy_policy"> بالضغط على دخول الطلب فأنت توافق على <b>سياسة الخصوصية </b></string>
+    <string name="welcome">مرحبا بك ...</string>
+    <string name="please_add_your_data_to_complete_the_registration">يرجي اضافة بياناتك لاكمال التسجيل</string>
+    <string name="name_">الإسم</string>
+    <string name="please_enter_your_name">يرجي ادخال اسمك</string>
+</resources>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="genders">
+        <item>Male</item>
+        <item>Female</item>
+    </string-array>
+
+    <string-array name="days">
+        <item>Saturday</item>
+        <item>Sunday</item>
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+    </string-array>
+
+
+    <string-array name="steps_returned_orders">
+        <item>Wait approval</item>
+        <item>In progress</item>
+        <item>Finished</item>
+    </string-array>
+
+
+    <string-array name="hours">
+        <item>1 hour</item>
+        <item>2 hours</item>
+    </string-array>
+
+    <string-array name="steps_special_stores">
+        <item>New</item>
+        <item>In progress</item>
+        <item>On way</item>
+        <item>Finished</item>
+    </string-array>
+
+    <string-array name="steps_google_stores">
+        <item>Awaiting approval</item>
+        <item>Store arrival</item>
+        <item>Issuing invoice</item>
+        <item>Delivered</item>
+    </string-array>
+
+    <string-array name="steps_no_delivery">
+        <item>Awaiting approval</item>
+        <item>In progress</item>
+        <item>Delivered</item>
+    </string-array>
+
+    <string-array name="steps_parcel_delivery">
+        <item>Awaiting approval</item>
+        <item>Receiving location</item>
+        <item>Delivery location</item>
+        <item>Delivered</item>
+    </string-array>
+
+    <string-array name="steps_special_order">
+        <item>Receive offers</item>
+        <item>On way</item>
+        <item>Delivered</item>
+    </string-array>
+
+    <string-array name="steps_delegate_special_stores">
+        <item>Under approval</item>
+        <item>In progress</item>
+        <item>On way</item>
+        <item>Delivered</item>
+    </string-array>
+
+    <string-array name="steps_delegate_google_stores">
+        <item>Under approval</item>
+        <item>Store arrival</item>
+        <item>Issuing invoice</item>
+        <item>Delivered</item>
+    </string-array>
+
+    <string-array name="steps_delegate_parcel_delivery">
+        <item>Under approval</item>
+        <item>Receiving location</item>
+        <item>Delivery location</item>
+        <item>Delivered</item>
+    </string-array>
+
+    <string-array name="steps_store_special_stores">
+        <item>Awaiting approval</item>
+        <item>In progress</item>
+        <item>Delivered to delegate</item>
+    </string-array>
+
+    <string-array name="steps_store_no_delivery">
+        <item>Awaiting approval</item>
+        <item>In progress</item>
+        <item>Delivered</item>
+    </string-array>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.textview.MaterialTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/tv_time"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="@dimen/_8sdp"
+    android:layout_marginBottom="@dimen/_8sdp"
+    android:background="@drawable/bg_primary"
+    android:gravity="center"
+    android:paddingHorizontal="@dimen/_4sdp"
+    android:paddingVertical="@dimen/_8sdp"
+    android:textColor="@color/colorAccent"
+    android:textSize="@dimen/_12ssp"
+    android:textStyle="bold"
+    tools:text="09 : 30 PM" />
+

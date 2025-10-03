@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/splash_nav"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.aait.splashui.splash.SplashFragment" />
+
+    <fragment
+        android:id="@+id/languageFragment"
+        android:name="com.aait.commonui.language.LanguageFragment">
+        <argument
+            android:name="from"
+            android:defaultValue="splash"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/introFragment"
+        android:name="com.aait.splashui.intro.IntroFragment" />
+
+    <!--            actions            -->
+
+    <action
+        android:id="@+id/action_splashFragment_to_languageFragment"
+        app:destination="@id/languageFragment"
+        app:popUpTo="@id/splashFragment"
+        app:popUpToInclusive="true" />
+
+    <action
+        android:id="@+id/action_global_introFragment"
+        app:destination="@id/introFragment" />
+
+</navigation>

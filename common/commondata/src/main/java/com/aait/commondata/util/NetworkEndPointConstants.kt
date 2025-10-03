@@ -1,0 +1,32 @@
+package com.aait.commondata.util
+
+object NetworkEndPointConstants {
+
+    const val INTRO = "intro"
+    const val ABOUT = "about"
+    const val LOGIN = "sign-in"
+    const val FORGET = "forget-password-send-code"
+    const val RESET_PASSWORD = "reset-password"
+    const val REGISTER_USER = "sign-up-user"
+    const val REGISTER_BUSINESS = "sign-up-provider"
+    const val RESEND_CODE = "resend-code"
+    const val REGISTER = "sign-up"
+    const val CONFIRMATION_ACCOUNT = "activate"
+    const val UPDATE_PASSWORD = "update-passward"
+    const val UPDATE_PROFILE = "update-profile"
+    const val CITIES = "cities"
+    const val COUNTRIES = "countries"
+    const val CATEGORIES = "categories"
+    const val PLACE_DETAILS = "place-details"
+    const val COMPOUND_DETAILS = "compound-details"
+    const val ACTIVE_ACCOUNT = "activate"
+    const val STORE_COMMENT = "store-comment"
+    const val STORE_COMMENT_PROVIDERS = "store-comment-providers"
+    const val COMMENTS = "comments"
+    const val SIGN_OUT = "sign-out"
+    const val DELETE_ACCOUNT = "delete-account"
+    const val NEW_COMPLAINT = "new-complaint"
+    const val CONTACT = "contact"
+    const val SETTINGS = "settings"
+    const val TERMS = "terms"
+}
